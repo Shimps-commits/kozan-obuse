@@ -213,6 +213,25 @@ figure.por-wrap{margin:0;position:relative;width:calc(var(--u)*52);height:calc(v
 .slide.active .door.l{transform:translateX(-100%)}
 .slide.active .door.r{transform:translateX(100%)}
 
+/* ---------- なぜ栗？ なぜ北斎？（栗の写真を背景に） ---------- */
+.kb-bg{position:absolute;inset:0;overflow:hidden}
+.slide.active .kb-bg.vis .bgp{animation:bgz 30s linear forwards}
+.kuri-scrim{position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(90deg,rgba(11,13,17,.93) 0%,rgba(11,13,17,.8) 42%,rgba(11,13,17,.25) 70%,rgba(11,13,17,.1) 100%),linear-gradient(0deg,rgba(11,13,17,.85),rgba(11,13,17,0) 30%)}
+.kuri-nar{bottom:calc(var(--u)*22);width:min(62vw,calc(var(--u)*112))}
+.three{display:flex;gap:calc(var(--u)*4);margin-top:calc(var(--u)*2)}
+.three > span{display:flex;flex-direction:column;align-items:center;gap:.2em;padding:calc(var(--u)*1.2) calc(var(--u)*2.4);border:1px solid rgba(255,255,255,.35);border-radius:4px;font-size:calc(var(--u)*2);color:var(--dim);text-shadow:none;background:rgba(11,13,17,.55)}
+.three b{font-size:calc(var(--u)*4.4);color:#fff}
+.three .me{border-color:var(--shu);background:rgba(216,69,47,.18)}
+.three .me b{color:#fff}
+.chain{position:absolute;left:6vw;right:6vw;bottom:calc(var(--u)*8);margin:0;padding:0;list-style:none;display:flex;align-items:center;gap:0;z-index:4}
+.chain li{flex:1;position:relative;text-align:center;font-size:calc(var(--u)*2.3);letter-spacing:.1em;color:#fff;padding-top:calc(var(--u)*3.2);font-weight:400}
+.chain li::before{content:"";position:absolute;left:50%;top:0;width:calc(var(--u)*1.8);height:calc(var(--u)*1.8);border-radius:50%;background:var(--ai2);transform:translateX(-50%)}
+.chain li::after{content:"";position:absolute;left:calc(50% + var(--u)*1.6);right:calc(-50% + var(--u)*1.6);top:calc(var(--u)*.85);height:1px;background:rgba(111,154,216,.6)}
+.chain li:last-child::after{display:none}
+.chain li.hot::before{background:var(--shu);box-shadow:0 0 calc(var(--u)*2) rgba(216,69,47,.8)}
+html[lang=en] .chain li{letter-spacing:.02em}
+
 /* ---------- 天保の大飢饉 ---------- */
 .famine-l .fit{left:73%;top:46%;filter:sepia(.15) brightness(.92)}
 .famine-l .cap{left:auto;right:5vw;max-width:30vw;text-align:right}
@@ -562,6 +581,13 @@ html.art:not(.inspect) .slide.active .layer.vis .fit,html.art:not(.inspect) .sli
   .pair{gap:calc(var(--u)*34)}
   .pair .who .fs{font-size:calc(var(--u)*22)!important}
   .gap46{top:calc(var(--u)*7);font-size:calc(var(--u)*9)}
+  .kuri-scrim{background:linear-gradient(0deg,rgba(11,13,17,.95) 0%,rgba(11,13,17,.85) 55%,rgba(11,13,17,.3) 80%,rgba(11,13,17,.6) 100%)}
+  .kuri-nar{bottom:calc(var(--u)*30)}
+  .three{gap:calc(var(--u)*2)}
+  .three b{font-size:calc(var(--u)*4.4)}
+  .three > span{font-size:max(calc(var(--u)*2),10px);padding:calc(var(--u)*1) calc(var(--u)*1.6)}
+  .chain{bottom:calc(var(--u)*18);left:4vw;right:4vw}
+  .chain li{font-size:max(calc(var(--u)*2.1),9px);letter-spacing:0}
   .slide[data-id="late"] .works{left:6vw}
   .slide[data-id="late"] .wk-img img{height:calc(var(--u)*18)}
   .slide[data-id="late"] .wk-q .ja{font-size:calc(var(--u)*5)}
